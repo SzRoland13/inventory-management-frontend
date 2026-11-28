@@ -7,9 +7,7 @@ import {
   PackageSearch,
   Settings,
   Users,
-  Clipboard,
   Warehouse,
-  BadgeDollarSign,
   ContactRound,
 } from 'lucide-react';
 
@@ -55,18 +53,6 @@ export const sidebarItems: SidebarItem[] = [
     label: 'sidebar.documents',
     path: Routes.Documents,
     icon: <Inbox className='w-4 h-4' />,
-    roles: [UserRole.MANAGER, UserRole.SALES, UserRole.ADMIN],
-  },
-  {
-    label: 'sidebar.reports',
-    path: Routes.Reports,
-    icon: <Clipboard className='w-4 h-4' />,
-    roles: [UserRole.MANAGER, UserRole.ADMIN],
-  },
-  {
-    label: 'sidebar.sales',
-    path: Routes.Sales,
-    icon: <BadgeDollarSign className='w-4 h-4' />,
     roles: [UserRole.MANAGER, UserRole.SALES, UserRole.ADMIN],
   },
   {
