@@ -10,8 +10,6 @@ export enum Routes {
   Partners = '/partners',
   Stocks = '/stocks',
   Documents = '/documents',
-  Reports = '/reports',
-  Sales = '/sales',
   Users = '/users',
   Settings = '/settings',
 }

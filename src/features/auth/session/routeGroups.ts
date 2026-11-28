@@ -7,8 +7,6 @@ export const PROTECTED_ROUTES: readonly Routes[] = [
   Routes.Partners,
   Routes.Stocks,
   Routes.Documents,
-  Routes.Reports,
-  Routes.Sales,
   Routes.Users,
   Routes.Settings,
 ];

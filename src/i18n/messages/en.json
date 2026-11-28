@@ -991,12 +991,6 @@
         "currencyUnavailable": "Choose a document currency before saving."
       }
     },
-    "reports": {
-      "title": "Report Management"
-    },
-    "sales": {
-      "title": "Sale Management"
-    },
     "settings": {
       "title": "Settings",
       "tabs": {
@@ -1535,8 +1529,6 @@
     "partners": "Partners",
     "stocks": "Stocks",
     "documents": "Documents",
-    "reports": "Reports",
-    "sales": "Sales",
     "settings": "Settings",
     "users": "Users",
     "header": {

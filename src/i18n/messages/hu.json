@@ -991,12 +991,6 @@
         "currencyUnavailable": "Mentés előtt válaszd ki a dokumentum pénznemét."
       }
     },
-    "reports": {
-      "title": "Riportkezelés"
-    },
-    "sales": {
-      "title": "Akciókezelés"
-    },
     "settings": {
       "title": "Beállítások",
       "tabs": {
@@ -1535,8 +1529,6 @@
     "partners": "Partnerek",
     "stocks": "Készletek",
     "documents": "Dokumentumok",
-    "reports": "Riportok",
-    "sales": "Akciók",
     "users": "Felhasználók",
     "settings": "Beállítások",
     "header": {
